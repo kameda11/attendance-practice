@@ -1,0 +1,288 @@
+.attendance-list-container {
+    margin: 0 auto;
+    padding: 50px 150px;
+    background-color: #F0EFF2;
+    min-height: 100vh;
+}
+
+.attendance-list-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    padding: 20px;
+}
+
+.attendance-list-header h1 {
+    margin: 0;
+    color: #000000;
+    font-size: 1.5em;
+    border-left: 8px solid #000000;
+    padding-left: 10px;
+}
+
+.date-navigation {
+    margin-bottom: 30px;
+}
+
+.nav-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #737373;
+    background-color: #ffffff;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.current-date {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #737373;
+    flex: 1;
+    gap: 10px;
+}
+
+.current-date h2 {
+    margin: 10px;
+    color: #000000;
+    font-weight: bold;
+}
+
+.date-selector {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.month-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+    width: 0;
+    height: 0;
+}
+
+.month-input::-webkit-calendar-picker-indicator {
+    display: none;
+}
+
+.calendar-button {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+.calendar-icon {
+    width: 20px;
+    height: 20px;
+    pointer-events: none;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+.btn-secondary {
+    background: #ffffff;
+    color: #737373;
+    text-decoration: none;
+}
+
+.arrow-left,
+.arrow-right {
+    width: 20px;
+    height: 20px;
+    color: #737373;
+}
+
+.attendance-main {
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 50px;
+}
+
+.attendance-table {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #737373;
+    border-bottom: 3px solid #E1E1E1;
+    font-weight: bold;
+}
+
+td {
+    padding: 12px 15px;
+    border-bottom: 2px solid #E1E1E1;
+    color: #737373;
+    font-weight: bold;
+}
+
+td a {
+    color: #000000;
+    text-decoration: none;
+}
+
+.action-button {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    color: #737373;
+}
+
+.action-button.detail {
+    color: #000000;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 0.8em;
+    font-weight: bold;
+    text-align: center;
+    min-width: 60px;
+}
+
+@media screen and (max-width: 1540px) and (min-width: 1400px) {
+    .attendance-list-container {
+        padding: 40px 150px;
+    }
+
+    .attendance-list-header h1 {
+        font-size: 1.4em;
+    }
+
+    .current-date h2 {
+        font-size: 16px;
+    }
+
+    .attendance-main {
+        margin-top: 40px;
+    }
+
+    th {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    td {
+        padding: 10px 12px;
+        font-size: 13px;
+    }
+
+    .action-button {
+        padding: 5px 10px;
+        font-size: 13px;
+    }
+
+    .status-badge {
+        font-size: 0.75em;
+        min-width: 55px;
+    }
+}
+
+@media screen and (max-width: 850px) and (min-width: 768px) {
+    .attendance-list-container {
+        padding: 30px;
+    }
+
+    .attendance-list-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .attendance-list-header h1 {
+        font-size: 1.3em;
+        border-left: 6px solid #000000;
+        padding-left: 8px;
+    }
+
+    .nav-content {
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .current-date {
+        flex-direction: row;
+        gap: 10px;
+        align-items: center;
+    }
+
+    .current-date h2 {
+        font-size: 15px;
+        margin: 5px;
+        order: 2;
+    }
+
+    .calendar-button {
+        order: 1;
+        position: static;
+        transform: none;
+        right: auto;
+        top: auto;
+    }
+
+    .attendance-main {
+        margin-top: 30px;
+    }
+
+    .attendance-table {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 700px;
+        font-size: 12px;
+    }
+
+    th {
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    td {
+        padding: 8px 6px;
+        font-size: 11px;
+    }
+
+    .action-button {
+        padding: 4px 8px;
+        font-size: 11px;
+    }
+
+    .status-badge {
+        font-size: 0.7em;
+        min-width: 50px;
+        padding: 3px 6px;
+    }
+}
